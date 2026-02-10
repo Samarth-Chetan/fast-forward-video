@@ -5,7 +5,7 @@ from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
-URL = "https://umich.instructure.com/courses/830168/assignments/3064122"
+URL = "url-of-webpage-with-video"
 
 PLAYBACK_RATE = 10.0          
 ARROW_PER_SECOND = 8         
